@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/991798646018939086/0d7c9ad604c64ed4bb2f7fb65f835484/artifacts
+end_time: 1757401053432
+entry_point_name: ''
+experiment_id: '991798646018939086'
+lifecycle_stage: active
+run_id: 0d7c9ad604c64ed4bb2f7fb65f835484
+run_name: trusting-steed-759
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757401053018
+status: 3
+tags: []
+user_id: Lokesh

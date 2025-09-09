@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/991798646018939086/e599db614d4d4c3fa6a3d2d998ea5169/artifacts
+end_time: 1757424902371
+entry_point_name: ''
+experiment_id: '991798646018939086'
+lifecycle_stage: active
+run_id: e599db614d4d4c3fa6a3d2d998ea5169
+run_name: welcoming-rook-486
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757424897494
+status: 3
+tags: []
+user_id: Lokesh

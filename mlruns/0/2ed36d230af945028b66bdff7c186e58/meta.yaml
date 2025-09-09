@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/2ed36d230af945028b66bdff7c186e58/artifacts
+end_time: 1757343116287
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2ed36d230af945028b66bdff7c186e58
+run_name: burly-mare-59
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757343116190
+status: 3
+tags: []
+user_id: Lokesh

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/810b124b4205449aa03cd82f4535cfb1/artifacts
+end_time: 1757400757242
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 810b124b4205449aa03cd82f4535cfb1
+run_name: bedecked-auk-538
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757400756572
+status: 3
+tags: []
+user_id: Lokesh

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/991798646018939086/7045dea69a0144ac85010ff4ce8e9210/artifacts
+end_time: 1757423441621
+entry_point_name: ''
+experiment_id: '991798646018939086'
+lifecycle_stage: active
+run_id: 7045dea69a0144ac85010ff4ce8e9210
+run_name: judicious-wren-425
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757423436155
+status: 3
+tags: []
+user_id: Lokesh

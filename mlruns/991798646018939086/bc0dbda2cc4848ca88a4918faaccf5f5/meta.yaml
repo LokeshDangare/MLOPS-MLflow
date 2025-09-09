@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/991798646018939086/bc0dbda2cc4848ca88a4918faaccf5f5/artifacts
+end_time: 1757403958700
+entry_point_name: ''
+experiment_id: '991798646018939086'
+lifecycle_stage: active
+run_id: bc0dbda2cc4848ca88a4918faaccf5f5
+run_name: ambitious-ant-38
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757403951048
+status: 3
+tags: []
+user_id: Lokesh

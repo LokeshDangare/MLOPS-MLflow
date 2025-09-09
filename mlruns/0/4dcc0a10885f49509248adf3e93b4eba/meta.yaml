@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/4dcc0a10885f49509248adf3e93b4eba/artifacts
+end_time: 1757342646327
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 4dcc0a10885f49509248adf3e93b4eba
+run_name: upbeat-kit-830
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757342646253
+status: 3
+tags: []
+user_id: Lokesh
