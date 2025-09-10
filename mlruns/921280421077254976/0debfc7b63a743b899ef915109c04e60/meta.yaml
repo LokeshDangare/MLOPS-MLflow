@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Viit/MLOPS-MLflow/mlruns/921280421077254976/0debfc7b63a743b899ef915109c04e60/artifacts
+end_time: 1757504481285
+entry_point_name: ''
+experiment_id: '921280421077254976'
+lifecycle_stage: active
+run_id: 0debfc7b63a743b899ef915109c04e60
+run_name: skillful-turtle-656
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757504481200
+status: 3
+tags: []
+user_id: Lokesh

@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Viit/MLOPS-MLflow/mlruns/921280421077254976/2070f141d2ff454da61c7d917632fcdd/artifacts
+end_time: 1757504481794
+entry_point_name: ''
+experiment_id: '921280421077254976'
+lifecycle_stage: active
+run_id: 2070f141d2ff454da61c7d917632fcdd
+run_name: learned-bird-573
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757504481760
+status: 3
+tags: []
+user_id: Lokesh

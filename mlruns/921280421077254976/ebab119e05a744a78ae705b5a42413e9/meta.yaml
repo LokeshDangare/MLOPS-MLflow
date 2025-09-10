@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Viit/MLOPS-MLflow/mlruns/921280421077254976/ebab119e05a744a78ae705b5a42413e9/artifacts
+end_time: 1757504481562
+entry_point_name: ''
+experiment_id: '921280421077254976'
+lifecycle_stage: active
+run_id: ebab119e05a744a78ae705b5a42413e9
+run_name: bold-mink-139
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757504481529
+status: 3
+tags: []
+user_id: Lokesh

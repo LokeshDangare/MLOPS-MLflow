@@ -1,0 +1,6 @@
+artifact_location: file:///D:/Viit/MLOPS-MLflow/mlruns/921280421077254976
+creation_time: 1757503391865
+experiment_id: '921280421077254976'
+last_update_time: 1757503391865
+lifecycle_stage: active
+name: breast-cancer-rf-hp

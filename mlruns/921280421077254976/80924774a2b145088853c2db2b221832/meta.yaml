@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Viit/MLOPS-MLflow/mlruns/921280421077254976/80924774a2b145088853c2db2b221832/artifacts
+end_time: 1757504481429
+entry_point_name: ''
+experiment_id: '921280421077254976'
+lifecycle_stage: active
+run_id: 80924774a2b145088853c2db2b221832
+run_name: unruly-doe-827
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757504481383
+status: 3
+tags: []
+user_id: Lokesh

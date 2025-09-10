@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Viit/MLOPS-MLflow/mlruns/921280421077254976/6523a95726d041c78f22625e518d4c2b/artifacts
+end_time: 1757504481660
+entry_point_name: ''
+experiment_id: '921280421077254976'
+lifecycle_stage: active
+run_id: 6523a95726d041c78f22625e518d4c2b
+run_name: masked-vole-978
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757504481621
+status: 3
+tags: []
+user_id: Lokesh

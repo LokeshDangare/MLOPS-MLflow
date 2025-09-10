@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Viit/MLOPS-MLflow/mlruns/921280421077254976/c8e03f971a2646398f769d296f341853/artifacts
+end_time: 1757504481748
+entry_point_name: ''
+experiment_id: '921280421077254976'
+lifecycle_stage: active
+run_id: c8e03f971a2646398f769d296f341853
+run_name: vaunted-turtle-793
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757504481713
+status: 3
+tags: []
+user_id: Lokesh

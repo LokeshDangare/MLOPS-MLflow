@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Viit/MLOPS-MLflow/mlruns/921280421077254976/models/m-9013136a9a2d478ab5bf2d63d91383a8/artifacts
+creation_timestamp: 1757503398643
+experiment_id: '921280421077254976'
+last_updated_timestamp: 1757503404981
+model_id: m-9013136a9a2d478ab5bf2d63d91383a8
+model_type: null
+name: random-forest-model
+source_run_id: 975502445f3e4af2b797f164958501a6
+status: 2
+status_message: null
